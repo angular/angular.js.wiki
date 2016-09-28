@@ -10,4 +10,6 @@ This is just a traditional async function with a `$scope.$apply()` called at the
 Do **NOT** randomly sprinkle it throughout your code. If you are doing  
 `if (!$scope.$$phase) $scope.$apply()` it's because you are not high enough in the call stack.
 
-Whenever possible, use AngularJS services instead of native. If you're creating an AngularJS service (such as for sockets) it should have a `$scope.$apply()` anywhere it fires a callback.
+Whenever possible, use AngularJS services instead of native. If you're creating an AngularJS service (such as for sockets) it should have a `$scope.$apply()` anywhere it fires a callback or broadcast/emit.
+
+For example, `$rootScope.$apply($rootScope.$broadcast('recievedMsg', msg));` is valid
