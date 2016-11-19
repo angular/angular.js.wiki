@@ -17,7 +17,7 @@ Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe 
 `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass)).
 
 6. **How can I serialize form data for submitting?**  
-**Don't**. Don't try to collect input values manually. Just attach `ng-model="data.myField"` onto every form input and take a gander at `$scope.data` when you finally need it.
+**Don't**. Don't try to collect input values manually. Just attach `ng-model="data.myField"` onto every form input and take a look at `$scope.data` when you finally need it.
 
 7. **Always have a '.' in your ng-models.**  
 [Misko best practice](http://www.youtube.com/watch?v=ZhfUv0spHCY&feature=youtu.be&t=30m).
