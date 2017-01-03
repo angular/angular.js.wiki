@@ -11,5 +11,5 @@ In AngularJS training, each topic is covered clearly and concisely and is packed
 * Learn how to extend and customize AngularJS
 * Learn how to test, refine, and deploy your AngularJS projects
 
-For more information Please visit [mindmajix.com](http;//mindmajix.com)
+For more information Please visit [mindmajix.com](http://mindmajix.com)
 Attend free live demo, mail me at info@mindmajix.com`
