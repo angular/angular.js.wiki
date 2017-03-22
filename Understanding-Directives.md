@@ -1,6 +1,6 @@
 ### [Generously reshared from AngularUI](https://github.com/angular-ui/angular-ui/blob/master/modules/directives/jq/README.md)
 
-This document is a (tangential) attempt to explain how AngularJS directives and the related compiling engine works so that you're not flailing around like a noodle the first time you try to tackle it yourself.
+This document is an (tangential) attempt to explain how AngularJS directives and the related compiling engine works so that you're not flailing around like a noodle the first time you try to tackle it yourself.
 
 ## Injecting, Compiling, and Linking functions
 
