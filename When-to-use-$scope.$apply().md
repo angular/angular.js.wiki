@@ -12,4 +12,4 @@ Do **NOT** randomly sprinkle it throughout your code. If you are doing
 
 Whenever possible, use AngularJS services instead of native. If you're creating an AngularJS service (such as for sockets) it should have a `$scope.$apply()` anywhere it fires a callback or broadcast/emit.
 
-For example, `$rootScope.$apply($rootScope.$broadcast('recievedMsg', msg));` is valid
+For example, `$rootScope.$apply($rootScope.$broadcast('receivedMsg', msg));` is valid
