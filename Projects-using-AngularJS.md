@@ -1,6 +1,7 @@
 **Visit <https://www.madewithangular.com> for the latest additions!**
 
 Launched sites:
+* https://www.thedailyproject.com - Productivity tool based on simplicity and efficiency.
 * https://gndf.io - Open Source Decision Engine.
 * http://shalat.co - Pray Times location based for Muslim
 * http://www.contentacle.com - Content management and planning software for bloggers and inbound marketers
