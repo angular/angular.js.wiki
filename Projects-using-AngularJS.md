@@ -1,6 +1,7 @@
 **Visit <https://www.madewithangular.com> for the latest additions!**
 
 Launched sites:
+* http://www.routeforpurchase.com-deals website
 * https://www.thedailyproject.com - Productivity tool based on simplicity and efficiency.
 * https://gndf.io - Open Source Decision Engine.
 * http://shalat.co - Pray Times location based for Muslim
@@ -29,7 +30,7 @@ Launched sites:
 * https://www.projectcamp.us - Online education platform
 * https://www.paytm.com - Indian Marketplace
 * https://www.xplenty.com - Data Integration Service. Simplified.
- http://www.routeforpurchase.com-deals website
+
 List of projects / examples
 * https://github.com/ivanproskuryakov/Aisel Framework based on Symfony2 & AngularJS 
 http://aisel.co
