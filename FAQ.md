@@ -1,4 +1,4 @@
-#### Related: [[Best Practices]], [[Anti-Patterns]]
+#### Related: [[Dev Guide: Best Practices]], [[Dev Guide: Anti-Patterns]]
 _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
 1. **Why does it think the jQuery plugin is missing?**  
