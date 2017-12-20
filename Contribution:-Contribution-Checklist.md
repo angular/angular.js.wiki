@@ -1,3 +1,5 @@
+# Contribution Checklist
+
 * Feature improves existing core functionality
 * API is compatible with existing Angular apis and relevant standards (if applicable)
 * Contributor signed CLA now or in the past (after signing leave a comment here with your real name)
