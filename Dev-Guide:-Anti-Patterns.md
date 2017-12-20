@@ -1,4 +1,4 @@
-#### Related: [[Best Practices]]
+#### Related: [[Dev Guide: Best Practices]]
 
 1. Don't wrap `element` inside of `$()`. All AngularJS elements are already jq-objects
 2. Don't do `if (!$scope.$$phase) $scope.$apply()`, it means your `$scope.$apply()` isn't high enough in the call stack.
