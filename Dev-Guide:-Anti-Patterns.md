@@ -1,3 +1,5 @@
+# Anti Patterns
+
 #### Related: [[Dev Guide: Best Practices]]
 
 1. Don't wrap `element` inside of `$()`. All AngularJS elements are already jq-objects
