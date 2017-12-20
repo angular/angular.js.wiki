@@ -1,3 +1,5 @@
+# Writing AngularJS Documentation
+
 The AngularJS project uses a form of [jsdoc](http://usejsdoc.org/) for all of its documentation.
 
 This means that all the docs are stored inline in the source code and so are kept in sync as the code changes.
