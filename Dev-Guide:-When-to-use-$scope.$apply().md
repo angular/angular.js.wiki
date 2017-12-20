@@ -1,3 +1,5 @@
+# When to use $scope.$apply()
+
 AngularJS provides wrappers for common native JS async behaviors:
 * Events => `ng-click`
 * Timeouts => `$timeout`
