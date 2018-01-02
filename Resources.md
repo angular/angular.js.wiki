@@ -3,6 +3,7 @@
 3. [Video Walkthroughs](http://egghead.io/)
 3. [[JSFiddle Examples]]
 4. [AngularJS-Learning](https://github.com/jmcunningham/AngularJS-Learning) from jmcunningham
+5. [Angularjs tutorial](https://hackr.io/tutorials/learn-angular)
 
 ### Tools
 1. [ngmodules.org plugin directory](http://ngmodules.org)
